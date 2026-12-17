@@ -33,7 +33,7 @@ jobs:
 
       - name: mobile deps
         working-directory: ./mobile
-        run: npm install
+        run: npm install --legacy-peer-deps
 
       - name: expo prebuild (ios)
         working-directory: ./mobile

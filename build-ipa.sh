@@ -17,7 +17,7 @@ npm run tsc
 
 echo "==> mobile deps"
 cd "$ROOT/mobile"
-npm install
+npm install --legacy-peer-deps
 
 echo "==> expo prebuild (ios)"
 npx expo prebuild --platform ios --clean
