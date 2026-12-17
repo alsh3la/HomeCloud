@@ -16,7 +16,6 @@ jobs:
     timeout-minutes: 60
     env:
       EXPO_PUBLIC_SERVER_URL: ${{ inputs.server_url }}
-      NODE_ENV: production
     steps:
       - uses: actions/checkout@v4
 

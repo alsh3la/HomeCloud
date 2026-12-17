@@ -7,7 +7,6 @@ set -euo pipefail
 
 ROOT="$(cd "$(dirname "$0")" && pwd)"
 export EXPO_PUBLIC_SERVER_URL="${EXPO_PUBLIC_SERVER_URL:-https://homecloudapi.asrient.com}"
-export NODE_ENV=production
 
 echo "==> Server: $EXPO_PUBLIC_SERVER_URL"
 
